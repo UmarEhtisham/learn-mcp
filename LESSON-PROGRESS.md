@@ -2,10 +2,10 @@
 
 A bookmark for the teacher (Claude). It isn't graded and isn't evidence.
 
-- **Step:** 01 is finished. The next step is 02, tool design (`step-02-tool-design/`), in a new thread
-- **Last finished:** all of step 01: build, NOTES.md, talk and work-checker. Live at https://learn-mcp-step-01.umar-lab.workers.dev/mcp
-- **Next:** if the tag `step-01-done` is missing, the final check in the main chat, then the commit, the tag and the push by the learner. After that, open step 02
-- **Decided:** `get_time` uses UTC when no zone is given, and an unknown zone returns an error with an example name
+- **Step:** 02, tool design (`step-02-tool-design/`), started 2026-12-31. Step 01 is finished and tagged
+- **Last finished:** step 02: code, live server, tests in both apps, `NOTES.md` and the work-checker. The learner still commits, tags `step-02-done` and pushes
+- **Next:** step 03, resources and prompts (`step-03-resources-and-prompts/`), in a new thread
+- **Decided:** a note has `id`, `customer` (the learner's idea), `text`, `tag` (optional) and `created_at`. The learner writes one tool and predicts results before each test
 - **Open:** nothing
 - **Before commit:** work-checker, submission checklist, "Talk it through with your teacher", then the final check in the main chat
 - **Check again later:**
